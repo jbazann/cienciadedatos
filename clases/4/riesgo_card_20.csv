@@ -1,0 +1,21 @@
+ID;Edad;Sexo;IMC;Ejercicio;Fumador;PAS;PAD;Riesgo cardiaco
+1;55;Masculino;28.5;nunca;si;NaN;90;Alto
+2;32;Femenino;25.3;a veces;no;120;80;Moderado
+3;67;Masculino;29.2;frecuente;si;160;100;Alto
+4;48;Femenino;0;nunca;no;115;75;Moderado
+5;26;Masculino;24.8;nunca;no;105;65;Bajo
+6;41;Femenino;27.6;frecuente;si;130;85;Alto
+7;73;Masculino;27.9;a veces;no;150;95;Alto
+8;39;Femenino;25.4;frecuente;no;110;70;Moderado
+9;58;Masculino;30.1;frecuente;si;170;105;Alto
+10;24;Femenino;24.2;frecuente;no;NaN;60;Bajo
+11;62;Masculino;26.5;a veces;no;135;80;Moderado
+12;45;Femenino;24.8;frecuente;si;125;80;Alto
+13;76;Masculino;30.7;nunca;no;145;90;Alto
+14;37;Femenino;24.1;a veces;no;110;70;Moderado
+15;59;Masculino;30.8;frecuente;si;165;110;Alto
+16;28;Femenino;24.5;frecuente;no;105;65;Bajo
+17;64;Masculino;27.2;nunca;no;130;80;Moderado
+18;42;Femenino;25.4;frecuente;si;120;75;Alto
+19;74;Masculino;0;a veces;no;155;95;Moderado
+20;61;Masculino;28.9;a veces;si;155;100;Alto
